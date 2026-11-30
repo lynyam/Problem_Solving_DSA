@@ -1,16 +1,17 @@
 class StockSpanner {
-    List<int[]> stack;
+    private final List<int[]> monoDecreased;
+
     public StockSpanner() {
-        stack = new ArrayList<>();
+        monoDecreased = new ArrayList<>();
     }
     
     public int next(int price) {
-        int answer = 1;
-        while (stack.size() > 0 && stack.get(stack.size() - 1)[0] <= price) {
-            answer += stack.remove(stack.size() - 1)[1];
+        int day = 1;
+        while (monoDecreased.size() > 0 && monoDecreased.get(monoDecreased.size() - 1)[0] <= price) {
+            day += monoDecreased.remove(monoDecreased.size() - 1)[1];
         }
-        stack.add(new int[]{price, answer});
-        return answer;
+        monoDecreased.add(new int[]{price, day});
+        return day;
     }
 }
 
