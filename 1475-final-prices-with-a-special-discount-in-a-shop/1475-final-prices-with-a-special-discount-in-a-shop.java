@@ -3,16 +3,16 @@ class Solution {
         Stack<Integer> monoNonDec = new Stack<>();
         int i = 0;
         int n = prices.length;
-        int[] answer = new int[n];
+        //int[] answer = new int[n];
 
         while (i < n) {
-            answer[i] = prices[i];
+            //answer[i] = prices[i];
             while (!monoNonDec.isEmpty() && prices[i] <= prices[monoNonDec.peek()]) {
-                answer[monoNonDec.pop()] -= prices[i];
+                prices[monoNonDec.pop()] -= prices[i];
             }
             monoNonDec.push(i);
             i++;
         }
-        return answer;
+        return prices;
     }
 }
