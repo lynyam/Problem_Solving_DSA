@@ -84,6 +84,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1413-minimum-value-to-get-positive-step-by-step-sum/) | Easy |
 | [1426-counting-elements](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1426-counting-elements/) | Easy |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1695-maximum-erasure-value](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1695-maximum-erasure-value/) | Medium |
@@ -151,6 +152,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0901-online-stock-span](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0901-online-stock-span/) | Medium |
 | [0946-validate-stack-sequences](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0946-validate-stack-sequences/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1544-make-the-string-great](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1544-make-the-string-great/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
@@ -317,6 +319,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0496-next-greater-element-i](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0496-next-greater-element-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0739-daily-temperatures/) | Medium |
 | [0901-online-stock-span](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0901-online-stock-span/) | Medium |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
