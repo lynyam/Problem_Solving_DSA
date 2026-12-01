@@ -57,6 +57,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [2000-reverse-prefix-of-word](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2434-using-a-robot-to-print-the-lexicographically-smallest-string/) | Medium |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -122,6 +123,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [2225-find-players-with-zero-or-one-losses](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2351-first-letter-to-appear-twice/) | Easy |
+| [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2434-using-a-robot-to-print-the-lexicographically-smallest-string/) | Medium |
 | [2540-minimum-common-value](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2540-minimum-common-value/) | Easy |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
@@ -150,10 +152,12 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [2000-reverse-prefix-of-word](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2434-using-a-robot-to-print-the-lexicographically-smallest-string/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0881-boats-to-save-people](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0881-boats-to-save-people/) | Medium |
+| [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2434-using-a-robot-to-print-the-lexicographically-smallest-string/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
