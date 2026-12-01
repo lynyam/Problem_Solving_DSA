@@ -139,6 +139,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0020-valid-parentheses/) | Easy |
 | [0071-simplify-path](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0071-simplify-path/) | Medium |
+| [0232-implement-queue-using-stacks](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0496-next-greater-element-i](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0496-next-greater-element-i/) | Easy |
 | [0739-daily-temperatures](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0739-daily-temperatures/) | Medium |
@@ -219,6 +220,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0901-online-stock-span](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0901-online-stock-span/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0933-number-of-recent-calls/) | Easy |
@@ -290,6 +292,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0239-sliding-window-maximum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0933-number-of-recent-calls](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
