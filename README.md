@@ -73,6 +73,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0643-maximum-average-subarray-i](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0713-subarray-product-less-than-k](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0724-find-pivot-index/) | Easy |
+| [0735-asteroid-collision](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0739-daily-temperatures/) | Medium |
 | [0881-boats-to-save-people](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0881-boats-to-save-people/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -147,6 +148,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0232-implement-queue-using-stacks](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0496-next-greater-element-i](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0496-next-greater-element-i/) | Easy |
+| [0735-asteroid-collision](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0739-daily-temperatures/) | Medium |
 | [0844-backspace-string-compare](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0901-online-stock-span](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0901-online-stock-span/) | Medium |
@@ -297,6 +299,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0735-asteroid-collision](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0735-asteroid-collision/) | Medium |
 | [0844-backspace-string-compare](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0844-backspace-string-compare/) | Easy |
 | [0946-validate-stack-sequences](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0946-validate-stack-sequences/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
