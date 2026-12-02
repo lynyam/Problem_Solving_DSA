@@ -17,10 +17,6 @@ class Solution {
             if (asteroid != 0)
                 stack.add(asteroid);
         }
-        int[] result = new int[stack.size()];
-        while (stack.size() > 0) {
-            result[stack.size() - 1] = stack.pop();
-        }
-        return result;
+        return stack.stream().mapToInt(Integer::intValue).toArray();
     }
 }
