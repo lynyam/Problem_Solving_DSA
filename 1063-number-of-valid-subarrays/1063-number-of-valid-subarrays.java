@@ -1,36 +1,20 @@
 class Solution {
     public int validSubarrays(int[] nums) {
+        Stack<Integer> mono = new Stack<>();
+        int i = 0;
         int n = nums.length;
-        int left = 0;
-        int right = 0;
-        int ans = 0;
+        int answer = 0;
 
-        while (left < n) {
-            int leftMost = nums[left];
-            right = left;
-            while(right < n) {
-                if (leftMost > nums[right]) {
-                    break;
-                }
-                right++;
+        while (i < n) {
+            while (!mono.empty() && nums[mono.peek()] > nums[i]) {
+                answer += i - mono.pop();
             }
-            ans += right - left;
-            left++;
+            mono.push(i);
+            i++;
         }
-        return ans;
-        
+        while (!mono.empty()) {
+            answer += n - mono.pop();
+        }
+        return answer;
     }
 }
-/*
- 1 4 2 5 3
- 1
-  1 4 2 5 3  => 5
- 4
-  4 => 1 
- 2
-  2 5 3 => 3
- 5
-  5 => 1
- 3
-   3 => 1
-*/
