@@ -41,6 +41,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0451-sort-characters-by-frequency](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0557-reverse-words-in-a-string-iii](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0567-permutation-in-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0567-permutation-in-string/) | Medium |
+| [0649-dota2-senate](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0649-dota2-senate/) | Medium |
 | [0771-jewels-and-stones](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0771-jewels-and-stones/) | Easy |
 | [0791-custom-sort-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0791-custom-sort-string/) | Medium |
 | [0844-backspace-string-compare](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0844-backspace-string-compare/) | Easy |
@@ -164,6 +165,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0649-dota2-senate](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0649-dota2-senate/) | Medium |
 | [0881-boats-to-save-people](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0881-boats-to-save-people/) | Medium |
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2434-using-a-robot-to-print-the-lexicographically-smallest-string/) | Medium |
 ## Sorting
@@ -311,6 +313,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0225-implement-stack-using-queues](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0239-sliding-window-maximum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0239-sliding-window-maximum/) | Hard |
+| [0649-dota2-senate](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0649-dota2-senate/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 ## Data Stream
