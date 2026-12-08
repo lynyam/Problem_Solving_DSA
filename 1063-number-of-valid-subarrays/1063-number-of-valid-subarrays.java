@@ -7,13 +7,12 @@ class Solution {
 
         while (i < n) {
             while (!mono.empty() && nums[mono.peek()] > nums[i]) {
-                answer += i - mono.pop();
+                mono.pop();
+                answer -= (n - i);
             }
             mono.push(i);
+            answer += n - i;
             i++;
-        }
-        while (!mono.empty()) {
-            answer += n - mono.pop();
         }
         return answer;
     }
