@@ -14,7 +14,7 @@ class Solution {
         }
 
 
-        while (true) {
+        while (rCount > 0 && dCount > 0) {
             i = 0;
             while (i < n) {
                 if (rights[i] == false){
@@ -40,8 +40,6 @@ class Solution {
                 else dBanRight++;
                 i++;
             }
-            if (rCount == 0 || dCount == 0)
-                break ;
         }
         return dCount == 0 ? "Radiant" : "Dire";
 
