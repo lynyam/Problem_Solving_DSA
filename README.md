@@ -92,6 +92,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [1512-number-of-good-pairs](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1695-maximum-erasure-value](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1695-maximum-erasure-value/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2090-k-radius-subarray-averages](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2090-k-radius-subarray-averages/) | Medium |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
@@ -160,6 +161,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [1063-number-of-valid-subarrays](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1063-number-of-valid-subarrays/) | Hard |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1544-make-the-string-great](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1544-make-the-string-great/) | Easy |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2000-reverse-prefix-of-word](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -331,6 +333,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0901-online-stock-span](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0901-online-stock-span/) | Medium |
 | [1063-number-of-valid-subarrays](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1063-number-of-valid-subarrays/) | Hard |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
