@@ -90,6 +90,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1673-find-the-most-competitive-subsequence](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
 | [1695-maximum-erasure-value](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1695-maximum-erasure-value/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
@@ -161,6 +162,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [1063-number-of-valid-subarrays](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1063-number-of-valid-subarrays/) | Hard |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1544-make-the-string-great](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1544-make-the-string-great/) | Easy |
+| [1673-find-the-most-competitive-subsequence](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2000-reverse-prefix-of-word](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
@@ -171,6 +173,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | ------- | ------- |
 | [0649-dota2-senate](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0649-dota2-senate/) | Medium |
 | [0881-boats-to-save-people](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0881-boats-to-save-people/) | Medium |
+| [1673-find-the-most-competitive-subsequence](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2434-using-a-robot-to-print-the-lexicographically-smallest-string/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -333,6 +336,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0901-online-stock-span](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0901-online-stock-span/) | Medium |
 | [1063-number-of-valid-subarrays](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1063-number-of-valid-subarrays/) | Hard |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [1673-find-the-most-competitive-subsequence](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 ## Monotonic Queue
 | Problem Name | Difficulty |
