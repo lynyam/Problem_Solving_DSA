@@ -96,6 +96,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [1732-find-the-highest-altitude](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2090-k-radius-subarray-averages](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2090-k-radius-subarray-averages/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [2270-number-of-ways-to-split-array](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2270-number-of-ways-to-split-array/) | Medium |
@@ -167,6 +168,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [1673-find-the-most-competitive-subsequence](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2000-reverse-prefix-of-word](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2434-using-a-robot-to-print-the-lexicographically-smallest-string/) | Medium |
@@ -342,6 +344,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1673-find-the-most-competitive-subsequence](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
