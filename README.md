@@ -100,6 +100,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [2225-find-players-with-zero-or-one-losses](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2248-intersection-of-multiple-arrays](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2248-intersection-of-multiple-arrays/) | Easy |
 | [2270-number-of-ways-to-split-array](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2270-number-of-ways-to-split-array/) | Medium |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2398-maximum-number-of-robots-within-budget/) | Hard |
 | [2540-minimum-common-value](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2540-minimum-common-value/) | Easy |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
@@ -144,6 +145,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0713-subarray-product-less-than-k](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2398-maximum-number-of-robots-within-budget/) | Hard |
 | [2540-minimum-common-value](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2540-minimum-common-value/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -227,6 +229,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1695-maximum-erasure-value](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1695-maximum-erasure-value/) | Medium |
 | [2090-k-radius-subarray-averages](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2090-k-radius-subarray-averages/) | Medium |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2398-maximum-number-of-robots-within-budget/) | Hard |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2958-length-of-longest-subarray-with-at-most-k-frequency/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -243,6 +246,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [1480-running-sum-of-1d-array](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [2270-number-of-ways-to-split-array](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2270-number-of-ways-to-split-array/) | Medium |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2398-maximum-number-of-robots-within-budget/) | Hard |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -276,6 +280,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0239-sliding-window-maximum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0451-sort-characters-by-frequency](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2398-maximum-number-of-robots-within-budget/) | Hard |
 ## Bucket Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -328,6 +333,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0649-dota2-senate](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0649-dota2-senate/) | Medium |
 | [0933-number-of-recent-calls](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0933-number-of-recent-calls/) | Easy |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2398-maximum-number-of-robots-within-budget/) | Hard |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -350,6 +356,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0239-sliding-window-maximum/) | Hard |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
+| [2398-maximum-number-of-robots-within-budget](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/2398-maximum-number-of-robots-within-budget/) | Hard |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
