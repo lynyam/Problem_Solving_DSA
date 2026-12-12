@@ -5,7 +5,6 @@ class Solution {
         int i = 0;
         long sumMin = 0;
         long sumMax = 0;
-        long sum = 0;
         long result = 0;
 
         while (i < n) {
@@ -17,7 +16,7 @@ class Solution {
             }
             stack.push(new int[]{i, count});
             sumMin += ((long)nums[i] * count);
-            sum += sumMin;
+            result -= sumMin;
             i++;
         }
         stack.clear();
@@ -34,6 +33,6 @@ class Solution {
             result += sumMax;
             i++;
         }
-        return result - sum;
+        return result;
     }
 }
