@@ -370,19 +370,23 @@ This repo store all problems i solved on DSA for ITW prepartion
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0112-path-sum/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0112-path-sum/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0112-path-sum/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0112-path-sum/) | Easy |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 <!---LeetCode Topics End-->
