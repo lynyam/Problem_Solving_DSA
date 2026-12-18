@@ -14,7 +14,7 @@ class Solution {
             while (!mono.empty() && arr[mono.peek()[0]] > arr[i]) {
                 int[] pop = mono.pop();
                 count += pop[1];
-                sum = (sum - (long)arr[pop[0]] * pop[1] + MOD) % MOD;
+                sum = (sum - (long)arr[pop[0]] * pop[1]) % MOD;
             }
             mono.push(new int[]{i, count});
             sum = (sum + (long)arr[i] * count) % MOD;
