@@ -371,6 +371,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0100-same-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0112-path-sum/) | Easy |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -378,6 +379,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0100-same-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0112-path-sum/) | Easy |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -392,5 +394,14 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0100-same-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0112-path-sum/) | Easy |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
+## Binary Lifting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+## Lowest Common Ancestor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 <!---LeetCode Topics End-->
