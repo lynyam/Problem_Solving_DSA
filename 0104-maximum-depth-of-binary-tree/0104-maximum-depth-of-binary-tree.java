@@ -24,12 +24,12 @@ class Solution {
 
         while (!stack.empty()) {
             Pair curr = stack.pop();
+            if (curr.node.right != null) {
+                stack.add(new Pair(curr.node.right, curr.depth + 1));
+            }
             ans = Math.max(ans, curr.depth);
             if (curr.node.left != null) {
                 stack.add(new Pair(curr.node.left, curr.depth + 1));
-            }
-            if (curr.node.right != null) {
-                stack.add(new Pair(curr.node.right, curr.depth + 1));
             }
         }
         return ans;
