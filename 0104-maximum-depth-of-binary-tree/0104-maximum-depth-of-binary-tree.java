@@ -13,14 +13,25 @@
  *     }
  * }
  */
+
 class Solution {
+    record Pair(TreeNode node, int depth){};
     public int maxDepth(TreeNode root) {
-        //because i can considerate each node as root of subtree rooted at this node 
-        // i could say the maxDepth for subtree rooted at node i is maxDepth between left subtree and
-        // right subtree + 1. the curent node.
-        // the base condition will be:
-        if (root == null)
-            return 0;
-        return 1 + Math.max(maxDepth(root.left), maxDepth(root.right));
+        if (root == null) return 0;
+        Stack<Pair> stack = new Stack<>();
+        stack.add(new Pair(root, 1));
+        int ans = 0;
+
+        while (!stack.empty()) {
+            Pair curr = stack.pop();
+            ans = Math.max(ans, curr.depth);
+            if (curr.node.left != null) {
+                stack.add(new Pair(curr.node.left, curr.depth + 1));
+            }
+            if (curr.node.right != null) {
+                stack.add(new Pair(curr.node.right, curr.depth + 1));
+            }
+        }
+        return ans;
     }
 }
