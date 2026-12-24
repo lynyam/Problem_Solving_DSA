@@ -14,13 +14,26 @@
  * }
  */
 class Solution {
+    record Pair(TreeNode node, int max){};
     public int goodNodes(TreeNode root) {
-        return dfs(root, Integer.MIN_VALUE);
-    }
+        Stack<Pair> stack = new Stack<>();
+        stack.push(new Pair(root, Integer.MIN_VALUE));
+        int ans = 0;
 
-    public int dfs(TreeNode root, int maxSoFar) {
-        if (root == null) return 0;
-        return (root.val >= maxSoFar ? 1 : 0) + dfs(root.left, Math.max(root.val, maxSoFar)) 
-        + dfs(root.right, Math.max(root.val, maxSoFar));
+        while (!stack.empty()) {
+            Pair curr = stack.pop();
+            int max = curr.max;
+            if (curr.node.val >= max) {
+                ans++;
+                max = curr.node.val;
+            }
+            if (curr.node.left != null) {
+                stack.push(new Pair(curr.node.left, max));
+            }
+            if (curr.node.right != null) {
+                stack.push(new Pair(curr.node.right, max));
+            }
+        }
+        return ans;        
     }
 }
