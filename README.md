@@ -374,6 +374,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0112-path-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0112-path-sum/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0872-leaf-similar-trees](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Depth-First Search
@@ -385,6 +386,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0112-path-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0112-path-sum/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0872-leaf-similar-trees](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Breadth-First Search
@@ -404,6 +406,7 @@ This repo store all problems i solved on DSA for ITW prepartion
 | [0112-path-sum](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0112-path-sum/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0872-leaf-similar-trees](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/0872-leaf-similar-trees/) | Easy |
 | [1026-maximum-difference-between-node-and-ancestor](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1026-maximum-difference-between-node-and-ancestor/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/lyn200M/Problem_Solving_DSA/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 ## Binary Lifting
