@@ -14,24 +14,18 @@
  * }
  */
 class Solution {
-    int result;
+    int result = 0;
     public int diameterOfBinaryTree(TreeNode root) {
-        result = 0;
-        preOrderdfs(root);
-        return (result);
+        dfs(root);
+        return result;
     }
-    public int preOrderdfs(TreeNode root) {
-        //base case 
-        if (root == null) return (0);
 
-        //PostOrder Traversal
-        int left = preOrderdfs(root.left);
-        int right = preOrderdfs(root.right);
+    private int dfs(TreeNode root) {
+        if (root == null) return 0;
 
-        //some logic to define result for current node
+        int left = dfs(root.left);
+        int right = dfs(root.right);
         result = Math.max(result, left + right);
-
-        //return value 
-        return (1 + Math.max(left, right));
+        return 1 + Math.max(left, right);
     }
 }
