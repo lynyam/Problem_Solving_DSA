@@ -16,13 +16,13 @@
 class Solution {
     public boolean leafSimilar(TreeNode root1, TreeNode root2) {
         if (root1 == null || root2 == null) return false;
-        return dfs(root1).equals(dfs(root2));
+        return dfs(root1).toString().equals(dfs(root2).toString());
     }
 
-    public String dfs(TreeNode root) {
-        if (root == null) return "";
+    public StringBuilder dfs(TreeNode root) {
+        if (root == null) return new StringBuilder();
         if (root.left == null && root.right == null)
-            return "#" + root.val;
-        return dfs(root.left) + dfs(root.right);
+            return new StringBuilder().append("#").append(root.val);
+        return new StringBuilder().append(dfs(root.left)).append(dfs(root.right));
     }
 }
